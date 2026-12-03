@@ -1,0 +1,36 @@
+[run] owner='atlas_test_user_01_04d1df' api_url='https://api.memoryo.dev' python='3.12.16'
+[task1.list] ok=True count=0
+[task2.add] status='queued' job_id='96ce30e2-316b-4f8d-ac6a-9ddb23a7694c' quota='FULL'
+[task2.job] status='completed' memories_created=1 created_ids=['6ff46b89-8ab3-4b81-9a21-8b12a22b75e1'] pending_buffered=0 seconds=6.1
+[task3.reply] status='answered' gate='available' attempts=1 waited_s=0.4 retrieved=['For project Atlas, send status updates as bullet points.'] retrieval_id='314b257e-e5b8-49d6-8ccb-2037cfe6b719'
+--- reply ---
+Project Atlas status:
+- Done: API schema frozen
+- Done: Auth service deployed to staging
+- In progress: Load test at 60% of target traffic
+- Blocked: Waiting on vendor sandbox keys
+- Next: Go/no-go review on Friday
+-------------
+[task4.add] status='queued' job_id='b2f63238-f869-4422-a884-d60202bcc659'
+[task4.job] status='completed' memories_created=1 created_ids=['33c377a9-2e40-4a7b-8279-1e469bb3526c'] pending_buffered=0
+[task4.reply] status='answered' gate='available' attempts=3 waited_s=5.0 retrieved=['Update: for project Atlas, use a short paragraph for status updates instead.']
+--- reply ---
+Project Atlas is on track overall. API schema frozen and auth service deployed to staging, the load test at 60% of target traffic, and we are waiting on vendor sandbox keys. Next up: Go/no-go review on Friday.
+-------------
+[task4.history_of_old_memory] http=200 changes=[(1, 'created'), (2, 'conflict_update')]
+[task5.SIMULATED_unreachable] status='fallback' gate='error:MemoryOSError' text="I can't reach my memory service right now, so I don't know your usual format. Here is a plain update: Project Atlas, next step is the Friday go/no-go review. I'll use your saved format once memory is back."
+[task5.SIMULATED_timeout] status='fallback' gate='error:MemoryOSError'
+[task5.SIMULATED_visibility_gate] gate='held'
+[task5.LIVE_add_after_paragraph] status='queued' job_status='completed' created=0 pending_buffered=1
+[task5.LIVE_read_after_job] hold='unavailable' review_cards=[('restate_source', ['keep_current', 'restate', 'dismiss'], 'Update: for project Atlas, use a short paragraph for status updates instead.')]
+[task4b.answer_source_review] action='keep_current' resolved=True next_step=None
+[task4b.reply_after_review] status='answered' attempts=1 waited_s=0.3 retrieved=['Update: for project Atlas, use a short paragraph for status updates instead.']
+--- reply ---
+Project Atlas is on track overall. API schema frozen and auth service deployed to staging, the load test at 60% of target traffic, and we are waiting on vendor sandbox keys. Next up: Go/no-go review on Friday.
+-------------
+[extraA.replay_same_payload] first=('queued', '1b9a1d6f-7097-45b4-ba0a-a1219a15a380', None) second=('processing', '1b9a1d6f-7097-45b4-ba0a-a1219a15a380', None)
+[extraA.replay_changed_payload] result='rejected' err='memory add replay mismatch'
+[extraB.retrieve] project='Atlas' hold=False items=['Update: for project Atlas, use a short paragraph for status updates instead.', 'For project Orion, send status updates as a table.']
+[extraB.retrieve] project='Orion' hold=False items=['Update: for project Atlas, use a short paragraph for status updates instead.', 'For project Orion, send status updates as a table.']
+[extraC.explicit_preferences] result='rejected' err='explicit preferences unavailable'
+[summary] results={1: 'pass', 2: 'pass', 3: 'pass', 4: 'pass', 5: 'pass', '4b': 'pass'}
