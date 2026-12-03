@@ -1,0 +1,22 @@
+{"t": "2026-12-03T07:33:48+00:00", "tag": "run", "owner": "atlas_test_user_01_04d1df", "api_url": "https://api.memoryo.dev", "python": "3.12.16"}
+{"t": "2026-12-03T07:33:49+00:00", "tag": "task1.list", "ok": true, "count": 0}
+{"t": "2026-12-03T07:33:50+00:00", "tag": "task2.add", "status": "queued", "job_id": "96ce30e2-316b-4f8d-ac6a-9ddb23a7694c", "quota": "FULL"}
+{"t": "2026-12-03T07:33:55+00:00", "tag": "task2.job", "status": "completed", "memories_created": 1, "created_ids": ["6ff46b89-8ab3-4b81-9a21-8b12a22b75e1"], "pending_buffered": 0, "seconds": 6.1}
+{"t": "2026-12-03T07:33:56+00:00", "tag": "task3.reply", "status": "answered", "gate": "available", "attempts": 1, "waited_s": 0.4, "retrieved": ["For project Atlas, send status updates as bullet points."], "retrieval_id": "314b257e-e5b8-49d6-8ccb-2037cfe6b719"}
+{"t": "2026-12-03T07:33:57+00:00", "tag": "task4.add", "status": "queued", "job_id": "b2f63238-f869-4422-a884-d60202bcc659"}
+{"t": "2026-12-03T07:34:02+00:00", "tag": "task4.job", "status": "completed", "memories_created": 1, "created_ids": ["33c377a9-2e40-4a7b-8279-1e469bb3526c"], "pending_buffered": 0}
+{"t": "2026-12-03T07:34:07+00:00", "tag": "task4.reply", "status": "answered", "gate": "available", "attempts": 3, "waited_s": 5.0, "retrieved": ["Update: for project Atlas, use a short paragraph for status updates instead."]}
+{"t": "2026-12-03T07:34:08+00:00", "tag": "task4.history_of_old_memory", "http": 200, "changes": [[1, "created"], [2, "conflict_update"]]}
+{"t": "2026-12-03T07:34:08+00:00", "tag": "task5.SIMULATED_unreachable", "status": "fallback", "gate": "error:MemoryOSError", "text": "I can't reach my memory service right now, so I don't know your usual format. Here is a plain update: Project Atlas, next step is the Friday go/no-go review. I'll use your saved format once memory is back."}
+{"t": "2026-12-03T07:34:08+00:00", "tag": "task5.SIMULATED_timeout", "status": "fallback", "gate": "error:MemoryOSError"}
+{"t": "2026-12-03T07:34:08+00:00", "tag": "task5.SIMULATED_visibility_gate", "gate": "held"}
+{"t": "2026-12-03T07:34:14+00:00", "tag": "task5.LIVE_add_after_paragraph", "status": "queued", "job_status": "completed", "created": 0, "pending_buffered": 1}
+{"t": "2026-12-03T07:34:14+00:00", "tag": "task5.LIVE_read_after_job", "hold": "unavailable", "review_cards": [["restate_source", ["keep_current", "restate", "dismiss"], "Update: for project Atlas, use a short paragraph for status updates instead."]]}
+{"t": "2026-12-03T07:34:15+00:00", "tag": "task4b.answer_source_review", "action": "keep_current", "resolved": true, "next_step": null}
+{"t": "2026-12-03T07:34:15+00:00", "tag": "task4b.reply_after_review", "status": "answered", "attempts": 1, "waited_s": 0.3, "retrieved": ["Update: for project Atlas, use a short paragraph for status updates instead."]}
+{"t": "2026-12-03T07:34:16+00:00", "tag": "extraA.replay_same_payload", "first": ["queued", "1b9a1d6f-7097-45b4-ba0a-a1219a15a380", null], "second": ["processing", "1b9a1d6f-7097-45b4-ba0a-a1219a15a380", null]}
+{"t": "2026-12-03T07:34:16+00:00", "tag": "extraA.replay_changed_payload", "result": "rejected", "err": "memory add replay mismatch"}
+{"t": "2026-12-03T07:34:29+00:00", "tag": "extraB.retrieve", "project": "Atlas", "hold": false, "items": ["Update: for project Atlas, use a short paragraph for status updates instead.", "For project Orion, send status updates as a table."]}
+{"t": "2026-12-03T07:34:29+00:00", "tag": "extraB.retrieve", "project": "Orion", "hold": false, "items": ["Update: for project Atlas, use a short paragraph for status updates instead.", "For project Orion, send status updates as a table."]}
+{"t": "2026-12-03T07:34:29+00:00", "tag": "extraC.explicit_preferences", "result": "rejected", "err": "explicit preferences unavailable"}
+{"t": "2026-12-03T07:34:29+00:00", "tag": "summary", "results": {"1": "pass", "2": "pass", "3": "pass", "4": "pass", "5": "pass", "4b": "pass"}}
